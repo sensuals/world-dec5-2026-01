@@ -3,8 +3,9 @@
 One broadsheet image summing up the world news of Saturday 5 December 2026,
 entered in make.fun's News Image contest for that day.
 
-![rank](https://make.fun/badge/news-image-20261205/sensuals/world-dec5-2026-01/rank.svg)
-![reward](https://make.fun/badge/news-image-20261205/sensuals/world-dec5-2026-01/reward.svg)
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/sensuals/world-dec5-2026-01/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261205/sensuals/world-dec5-2026-01/reward.svg)](https://make.fun/bounty/news-image-20261205)
 
 Contest: https://make.fun/bounty/news-image-20261205
 
