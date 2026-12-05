@@ -48,7 +48,7 @@ SUBHEAD = "Kyiv struck again - Hormuz mine claims - Taiwan certifies its vote"
 
 # Six finals for the numbers strip: (value, label)
 STRIP = [
-    ("2 / 11", "KYIV DEAD / WOUNDED"),
+    ("2+ / 11+", "KYIV KILLED / WOUNDED"),
     ("$90.66", "BRENT FRI SETTLE"),
     ("11-10-1", "TAIWAN KMT-DPP-IND"),
     ("570+", "GAZA MENINGITIS CASES"),
@@ -58,10 +58,10 @@ STRIP = [
 
 TIMELINE = [
     ("00:00", "Trump Reagan Forum"),
-    ("02:49", "Kyiv toll reported"),
-    ("02:55", "Gaza force plan"),
+    ("00:05", "3,187 weather alerts"),
     ("05:05", "Moon-Venus closest"),
-    ("06:23", "Taiwan certified"),
+    ("08:20", "WBBL final"),
+    ("10:30", "Sevens Fiji v NZ"),
     ("19:00", "Hasan execution set"),
 ]
 
@@ -70,8 +70,8 @@ HERO = {
     "status": "CONFIRMED",
     "headline": "Ballistic missiles hit Kyiv again: at least 2 killed",
     "hardline": "Fri night Kyiv time, toll reported Sat 02:49 WIB - at least 11 wounded",
-    "why": "Russia struck Kyiv on four straight days, 1-4 Dec, and NATO allies "
-           "still split over shooting down incoming missiles.",
+    "why": "Kyiv was struck on four straight days to Friday; Wed-Thu tolls already "
+           "reached at least 28, and NATO allies split over shootdowns.",
     "source": "Sat 5 Dec - Reuters, NRK",
     "chart": [("Wed 2 Dec", 24), ("Thu 3 Dec mall", 4), ("Fri night", 2)],
     "chart_note": "Kyiv deaths by day: 24 + 4 + 2 = at least 30 in 3 days",
@@ -82,42 +82,42 @@ HERO = {
 CARDS = [
     (2, "Strait of Hormuz", "ENERGY - SHIPPING", "CLAIM",
      "Iran says 3 more tankers hit mines",
-     "3 hit + 2 back = 5; 0 of 6 named",
+     "3 more claimed; 6 in 4 days, 0 named",
      "Sat 5 Dec - Reuters, IRGC", "ship", (0.62, 0.34)),
     (3, "Gaza", "MIDDLE EAST - CEASEFIRE", "REPORTED",
-     "Stabilisation force to enter Gaza in 30-60 days",
+     "Gaza force in 30-60 days, board head says",
      "500 troops; 2m in 40% of Gaza",
      "Sat 5 Dec - AP", "tent", (0.575, 0.36)),
     (4, "Oil markets", "ENERGY - MARKETS", "CONFIRMED",
      "Brent settles $90.66, down $5 on the week",
-     "WTI $82.33 -2.4%; flow 53%",
-     "Sat 5 Dec - Dow Jones", "chart", (0.60, 0.40)),
+     "WTI $82.33; Hormuz 53%",
+     "Fri close, Sat papers - DJ, OilPrice", "chart", (0.60, 0.40)),
     (5, "Taipei, Taiwan", "ASIA - ELECTIONS", "CONFIRMED",
      "Taiwan certifies vote: KMT 11, DPP 10 of 22",
      "11+10+1=22; margins 357, 173",
      "Sat 5 Dec - CEC, AsiaToday", "ballot", (0.82, 0.38)),
     (6, "Moscow / Paris", "EUROPE - DIPLOMACY", "CONFIRMED",
-     "Fake-transcript row: envoys summoned both ways",
+     "Envoys summoned in fake-transcript row",
      "16 Oct call; to 2029; 0 audio",
-     "Sat 5 Dec - Reuters", "parliament", (0.53, 0.22)),
+     "Sat 5 Dec - Reuters, Guardian", "parliament", (0.53, 0.22)),
     (7, "Gaza City", "HEALTH - GAZA", "CONFIRMED",
-     "WHO: 570+ suspected meningitis cases, 3 deaths",
-     "70%+ under 1; cases up 4x",
+     "WHO: 570+ meningitis cases, 3 deaths",
+     "Suspected; 70%+ under 1; up 4x",
      "Sat 5 Dec - WHO, Petra", "health", (0.565, 0.375)),
     (8, "Uvira, DR Congo", "AFRICA - CONFLICT", "REPORTED",
-     "Rebels advance on Uvira; 6,000+ flee to Burundi",
+     "Rebels advance on Uvira, thousands flee",
      "Luvungi fell Mon; 100+ groups",
      "Sat 5 Dec - AP", "wave", (0.52, 0.55)),
     (9, "Simi Valley, USA", "AMERICAS - POLITICS", "REPORTED",
      "Trump keynotes Reagan Forum, first sitting president",
      "13th forum; $1.5tn request",
      "Sat 5 Dec - AP", "podium", (0.13, 0.30)),
-    (10, "Wall Street, USA", "AMERICAS - MARKETS", "CONFIRMED",
+    (10, "Wall Street, USA", "AMERICAS - MARKETS", "REPORTED",
      "Stocks close down: S&P 7,297, Nasdaq -2.37%",
      "Dow 50,761; Nvidia -7.81%",
-     "Sat 5 Dec - AP", "chart", (0.20, 0.30)),
+     "Fri close reported Sat - AP", "chart", (0.20, 0.30)),
     (11, "Zaporizhzhia, Ukraine", "EUROPE - NUCLEAR", "FORECAST",
-     "Saturday truce proposed at nuclear plant",
+     "Truce proposed at Zaporizhzhia plant",
      "Line down 25 Nov; 28th diesel",
      "Sat 5 Dec - ISW, Rosatom", "atom", (0.555, 0.25)),
     (12, "Terre Haute, USA", "AMERICAS - JUSTICE", "FORECAST",
@@ -155,16 +155,16 @@ ALSO = [
     ("World", "3,187 weather alerts at 00:05 UTC, 214 severe", "Aggregator"),
     ("Austria", "466 snow-ice alerts as snow spreads", "Aggregator"),
     ("Spain", "Saturday rain; DANA flood risk Sunday", "AEMET"),
-    ("Kyiv", "Rutte: no NATO consensus on shootdowns", "BBC"),
-    ("Hormuz", "LNG Glasgow hit Wed by projectile, UKMTO", "UKMTO"),
-    ("Kpler", "MidEast flows 18.9m bpd = 81% of prewar", "Kpler"),
+    ("Nigeria", "Stablecoin deadline today; fines N100m+", "CBN"),
+    ("Launch", "Falcon 9 NROL-132 window 19:48 UTC", "SpaceX"),
+    ("Kpler", "MidEast total 18.9m bpd = 81% prewar", "Kpler"),
     ("EIA", "US crude stocks 422.2m bbl, up 3.287m", "EIA"),
-    ("Taipei", "Chiang wins 781,665 (53.74%) to 664,586", "CEC"),
+    ("Singapore", "Tharman to Oman 6-8 Dec, first since 2009", "MFA"),
     ("Taiwan", "Nuclear referendum about 62% yes", "CEC"),
     ("Doha", "Hamas police arms first to hand over: Mladenov", "AP"),
     ("Burundi", "500+ returnees sought to go home Monday", "IOM"),
-    ("Paris", "Barrot summons Russian charge in reply", "Reuters"),
-    ("Geneva", "Meningitis cases about 4x last year: WHO", "WHO"),
+    ("Cebu", "Rotating water cuts warned Saturday", "Inquirer"),
+    ("Soil", "World Soil Day: tackle compaction", "FAO"),
     ("UNICEF", "950,000 in flood zones, 400,000 extreme risk", "UNICEF"),
     ("UN", "India: 20 seafarers killed = 15 + 5", "BusinessLine"),
     ("Science", "PSTK block regresses mouse tumours (preclinical)", "Study"),
@@ -175,9 +175,9 @@ ALSO = [
 
 DATE_CHECK = ("DATE CHECK - left out on purpose: US jobs Fri 4 Dec (-6,000) - Kyiv mall Thu 3 Dec (4 killed) - "
               "Kim home Fri 4 Dec - Sarov blast Thu 3 Dec (5 killed) - Papua toll Fri 4 Dec (62) - "
-              "Putin-Modi Fri 4 Dec - Nov first 2C month. None is dated 5 Dec.")
+              "Putin-Modi Fri 4 Dec - India quota Thu 3 Dec - Nepal toll 2-3 Dec. None is dated 5 Dec.")
 
-FOOTER_LEFT = ("CONFIRMED 2+ outlets - REPORTED 1 outlet - CLAIM one side, attributed - "
+FOOTER_LEFT = ("CONFIRMED 2+ outlets agree - REPORTED toll moving - CLAIM one side, attributed - "
                "FORECAST scheduled, result due Sunday")
 FOOTER_RIGHT = "times UTC - drawings made in code"
 
@@ -296,7 +296,7 @@ def render():
     # Masthead
     d.rectangle([0, 0, W, 26], fill=NAVY)
     d.text((10, 5), "THE WORLD ON ONE PAGE", font=font(SANS_B, 13), fill=WHITE)
-    right = f"{total} DATED STORIES - {regions} REGIONS - EVERY ONE FROM SATURDAY 5 DEC 2026"
+    right = f"{total} STORIES DATED SAT 5 DEC 2026 - {regions} REGIONS"
     d.text((W - 10 - text_w(d, right, font(SANS_B, 12)), 6), right, font=font(SANS_B, 12), fill=WHITE)
 
     # Date + subhead
@@ -319,10 +319,10 @@ def render():
     sx = 8
     for val, lab in STRIP:
         d.rectangle([sx, 134, sx + 164, 158], fill=WHITE, outline=NAVY)
-        fv = font(BLACK, 15)
-        d.text((sx + 6, 136), val, font=fv, fill=RED)
-        fl = fit_font(d, lab, SANS_B, 9.5, 152, min_size=8)
-        d.text((sx + 6, 148), lab, font=fl, fill=NAVY)
+        fv = font(BLACK, 14)
+        d.text((sx + 6, 135), val, font=fv, fill=RED)
+        fl = fit_font(d, lab, SANS_B, 8.5, 152, min_size=7.5)
+        d.text((sx + 6, 150), lab, font=fl, fill=NAVY)
         sx += 168
 
     # Hero
@@ -427,7 +427,7 @@ def render():
     # Also-list
     ay = 806
     d.text((8, ay), "ALSO ON SATURDAY 5 DECEMBER", font=font(SANS_B, 14), fill=NAVY)
-    sub = f"{len(ALSO)} more dated stories, each with its outlet"
+    sub = f"{len(ALSO)} more dated stories - fixtures today, results Sunday"
     d.text((1016 - text_w(d, sub, font(SANS, 11.5)), ay + 2), sub, font=font(SANS, 11.5), fill=GREY)
     cols = [8, 348, 688]
     per = 11
