@@ -57,12 +57,12 @@ STRIP = [
 ]
 
 TIMELINE = [
-    ("00:00", "Trump Reagan Forum"),
-    ("00:05", "3,187 weather alerts"),
-    ("05:05", "Moon-Venus closest"),
+    ("00:00", "Trump forum"),
+    ("00:05", "3,187 alerts"),
+    ("05:05", "Moon-Venus"),
     ("08:20", "WBBL final"),
     ("10:30", "Sevens Fiji v NZ"),
-    ("19:00", "Hasan execution set"),
+    ("19:00", "Hasan execution"),
 ]
 
 HERO = {
@@ -98,7 +98,7 @@ CARDS = [
      "Sat 5 Dec - CEC, AsiaToday", "ballot", (0.82, 0.38)),
     (6, "Moscow / Paris", "EUROPE - DIPLOMACY", "CONFIRMED",
      "Envoys summoned in fake-transcript row",
-     "16 Oct call; to 2029; 0 audio",
+     "Claim: fight to 2029; no audio",
      "Sat 5 Dec - Reuters, Guardian", "parliament", (0.53, 0.22)),
     (7, "Gaza City", "HEALTH - GAZA", "CONFIRMED",
      "WHO: 570+ meningitis cases, 3 deaths",
@@ -116,13 +116,13 @@ CARDS = [
      "Stocks close down: S&P 7,297, Nasdaq -2.37%",
      "Dow 50,761; Nvidia -7.81%",
      "Fri close reported Sat - AP", "chart", (0.20, 0.30)),
-    (11, "Zaporizhzhia, Ukraine", "EUROPE - NUCLEAR", "FORECAST",
+    (11, "Zaporizhzhia, Ukraine", "EUROPE - NUCLEAR", "REPORTED",
      "Truce proposed at Zaporizhzhia plant",
      "Line down 25 Nov; 28th diesel",
      "Sat 5 Dec - ISW, Rosatom", "atom", (0.555, 0.25)),
-    (12, "Terre Haute, USA", "AMERICAS - JUSTICE", "FORECAST",
-     "First US military execution since 1961",
-     "19:00 UTC; 13 killed 2009",
+    (12, "United States", "AMERICAS - JUSTICE", "FORECAST",
+     "Military execution set for 19:00 UTC",
+     "First since 1961; 13 killed 2009",
      "Sat 5 Dec - AP", "gavel", (0.19, 0.32)),
     (13, "Reko Diq, Pakistan", "ASIA - SECURITY", "REPORTED",
      "Militants seize hostages at Reko Diq mine",
@@ -133,7 +133,7 @@ CARDS = [
 MAP_LABELS = [
     "1 Kyiv", "2 Hormuz", "3 Gaza", "4 Oil/Hormuz", "5 Taipei", "6 Moscow",
     "7 Gaza City", "8 Uvira", "9 Simi Valley", "10 New York", "11 Zaporizhzhia",
-    "12 Terre Haute", "13 Reko Diq",
+    "12 United States", "13 Reko Diq",
 ]
 
 # Also-list 14-46: (place, text with number, outlet)
@@ -322,7 +322,7 @@ def render():
         fv = font(BLACK, 14)
         d.text((sx + 6, 135), val, font=fv, fill=RED)
         fl = fit_font(d, lab, SANS_B, 8.5, 152, min_size=7.5)
-        d.text((sx + 6, 150), lab, font=fl, fill=NAVY)
+        d.text((sx + 6, 149), lab, font=fl, fill=NAVY)
         sx += 168
 
     # Hero
